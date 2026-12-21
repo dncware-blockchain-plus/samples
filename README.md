@@ -8,6 +8,7 @@
 ### 設計ガイド２ [NFTを利用するアプリケーション](https://dncware-blockchain-plus.github.io/samples/docs/design-guide02.pdf)
 ### 設計ガイド３ [秘密分散ストレージ機能の利用](https://dncware-blockchain-plus.github.io/samples/docs/design-guide03.pdf)
 ### 設計ガイド４ [ブロックチェーンアプリケーションでのウォレットの利用](https://dncware-blockchain-plus.github.io/samples/docs/design-guide04.pdf)
+### 設計ガイド５ [既存の認証とブロックチェーンの組み合わせ](https://dncware-blockchain-plus.github.io/samples/docs/design-guide05.html)
 
 # basicサンプル一覧
 ### 基礎編１ [ブロックチェーンにアクセスする基本形の例](https://dncware-blockchain-plus.github.io/samples/basic/basic01.html)
@@ -27,7 +28,9 @@
 ### 基礎編１５ [トランザクションログをコントラクト内から参照する例](https://dncware-blockchain-plus.github.io/samples/basic/basic15.html)
 ### 基礎編１６ [ACLグループ](https://dncware-blockchain-plus.github.io/samples/basic/basic16.html)
 ### 基礎編１７ [ACLグループの特長](https://dncware-blockchain-plus.github.io/samples/basic/basic17.html)
-### 基礎編１８ [V3.7新機能:コントラクトAPI:isReadMode()](https://dncware-blockchain-plus.github.io/samples/basic/basic18.html)
+### 基礎編１８ [コントラクトAPI:isReadMode()](https://dncware-blockchain-plus.github.io/samples/basic/basic18.html)
+### 基礎編１９ [1000件のトランザクションの中から特定のトランザクションを検索](https://dncware-blockchain-plus.github.io/samples/basic/basic19.html)
+### 基礎編２０ [c1terminateによるオブジェクト終了の詳細な挙動](https://dncware-blockchain-plus.github.io/samples/basic/basic20.html)
 
 # advancedサンプル一覧
 ### 応用編１ [トランザクション要求を作成し署名する方法](https://dncware-blockchain-plus.github.io/samples/advanced/advanced01.html)
@@ -41,10 +44,12 @@
 ### 応用編９ [ピアの構成情報の取得](https://dncware-blockchain-plus.github.io/samples/advanced/advanced09.html)
 ### 応用編１０ [SPV(Simplified Payment Verification)機能](https://dncware-blockchain-plus.github.io/samples/advanced/advanced10.html)
 ### 応用編１１ [アクセス権限callable_to(呼び出し許可先リスト）](https://dncware-blockchain-plus.github.io/samples/advanced/advanced11.html)
-### 応用編１２ [V3.7新機能:ストレージ機能](https://dncware-blockchain-plus.github.io/samples/advanced/advanced12.html)
-### 応用編１３ [V3.7新機能:秘密分散機能](https://dncware-blockchain-plus.github.io/samples/advanced/advanced13.html)
-### 応用編１４ [V3.8新機能:代理ウォレット機能によるクロスデバイスログイン](https://dncware-blockchain-plus.github.io/samples/advanced/advanced14.html)
-### 応用編１５ [V3.8新機能:代理ウォレット機能による権限の制限](https://dncware-blockchain-plus.github.io/samples/advanced/advanced15.html)
+### 応用編１２ [ストレージ機能](https://dncware-blockchain-plus.github.io/samples/advanced/advanced12.html)
+### 応用編１３ [秘密分散機能](https://dncware-blockchain-plus.github.io/samples/advanced/advanced13.html)
+### 応用編１４ [代理ウォレット機能によるクロスデバイスログイン](https://dncware-blockchain-plus.github.io/samples/advanced/advanced14.html)
+### 応用編１５ [代理ウォレット機能による権限の制限](https://dncware-blockchain-plus.github.io/samples/advanced/advanced15.html)
+### 応用編１６ [V3.9新機能:fetchTxResultVerifiedによる過去に発行されたトランザクションの検証](https://dncware-blockchain-plus.github.io/samples/advanced/advanced16.html)
+### 応用編１７ [V3.9新機能:fetchTxResultVerifiedの応用事例（イベントログのSPV検証）](https://dncware-blockchain-plus.github.io/samples/advanced/advanced17.html)
 
 # practicalサンプル一覧
 ### コイン参照コード [インタフェース定義](https://dncware-blockchain-plus.github.io/samples/practical/coin-spec.html)
